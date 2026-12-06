@@ -35,5 +35,5 @@ Course Information: This course provides a systematic introduction to the core i
 | 11/7 | Half-Angle Identities and Inverse Trigonometric Functions | [N8](Notes/N8.pdf) | [HW8](Homework/HW8.pdf) |
 | 11/14 | Complex Numbers and the Geometry of Multiplication | [N9](Notes/N9.pdf) | [HW9](Homework/HW9.pdf) |
 | 11/21 | Hyperbolic Functions and Conic Sections | [N10](Notes/N10.pdf) | [HW10](Homework/HW10.pdf) |
-| 12/5 | TBD | N11 | TBD |
+| 12/5 | Mathematical Induction | [N11](Notes/N11.pdf) | TBD |
 | 12/12 | TBD | N12 | TBD |
